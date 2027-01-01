@@ -26,6 +26,22 @@ section{padding:45px 20px;max-width:950px;margin:auto}
 h2{color:#e7c46e;text-align:center}
 .card{background:#102747;padding:22px;margin:18px 0;border-radius:12px;border:1px solid #806b3d}
 .button{display:inline-block;background:#d5ad55;color:#07152d;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px}
+#videos .video-featured{display:flex;align-items:center;gap:24px}
+#videos .video-featured__image{display:block;width:min(38%,360px);height:auto;flex:none;border-radius:9px}
+#videos .video-featured__content{flex:1}
+#videos .video-featured__content h3{margin-top:0}
+#videos .library-intro{text-align:center}
+#videos .video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:24px}
+#videos .video-card{display:flex;flex-direction:column;margin:0;padding:16px}
+#videos .video-card__image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px}
+#videos .video-card h3{margin:14px 0 4px;color:#f0d58a}
+#videos .video-card p{margin:0;flex:1}
+#videos .video-card .button{align-self:flex-start}
+@media(max-width:600px){
+  #videos .video-featured{align-items:stretch;flex-direction:column}
+  #videos .video-featured__image{width:100%;max-width:none}
+  #videos .video-card .button{align-self:stretch;text-align:center}
+}
 footer{text-align:center;background:#0b2044;padding:25px;color:#d8c58f;border-top:1px solid #a88742}
 </style>
 </head>
@@ -55,14 +71,66 @@ footer{text-align:center;background:#0b2044;padding:25px;color:#d8c58f;border-to
 </div>
 
 <section id="videos">
-<h2>Mensajes que llevan esperanza</h2>
-<div class="card">
+<h2>Videos y mensajes</h2>
+<article class="card video-featured">
+<img class="video-featured__image"
+     src="assets/miniatura-quizas-no-es-que-dios-callo.svg"
+     alt="Miniatura ilustrativa de «Quizás no es que Dios calló»">
+<div class="video-featured__content">
 <h3>Video destacado</h3>
 <h3>Quizás no es que Dios calló</h3>
 <p>Una reflexión para quienes esperan una respuesta y necesitan recordar que Dios sigue hablando.</p>
 <a class="button" href="https://www.facebook.com/share/r/1AQCeVbFk9/"
    target="_blank" rel="noopener noreferrer">Ver video destacado en Facebook</a>
 </div>
+</article>
+<div class="library-intro">
+  <h2>Biblioteca de videos</h2>
+  <p>Mensajes publicados por el ministerio. Selecciona una tarjeta para ver el video original en Facebook.</p>
+</div>
+<div class="video-grid" id="video-library" aria-live="polite"></div>
+<script>
+const ministryVideos = [
+  {
+    title: "Quizás no es que Dios calló",
+    description: "Una reflexión para quienes esperan una respuesta y necesitan recordar que Dios sigue hablando.",
+    url: "https://www.facebook.com/share/r/1AQCeVbFk9/",
+    thumbnail: "assets/miniatura-quizas-no-es-que-dios-callo.svg"
+  }
+];
+
+const videoLibrary = document.getElementById("video-library");
+
+ministryVideos.forEach((video) => {
+  const card = document.createElement("article");
+  card.className = "card video-card";
+
+  const image = document.createElement("img");
+  image.className = "video-card__image";
+  image.src = video.thumbnail;
+  image.alt = `Miniatura ilustrativa de «${video.title}»`;
+  image.loading = "lazy";
+  card.append(image);
+
+  const title = document.createElement("h3");
+  title.textContent = video.title;
+  card.append(title);
+
+  const description = document.createElement("p");
+  description.textContent = video.description;
+  card.append(description);
+
+  const link = document.createElement("a");
+  link.className = "button";
+  link.href = video.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "Ver video original en Facebook";
+  card.append(link);
+
+  videoLibrary.append(card);
+});
+</script>
 </section>
 
 <section id="oracion">
