@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Quizás no es que Dios calló</title>
+  <desc id="description">Miniatura ilustrativa azul real y dorada del Ministerio La VOZ que Llama.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07152d"/>
+      <stop offset="1" stop-color="#183967"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d58a"/>
+      <stop offset="1" stop-color="#c9a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#background)"/>
+  <circle cx="520" cy="180" r="118" fill="none" stroke="#c9a34a" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="520" cy="180" r="86" fill="none" stroke="#c9a34a" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M518 146v68l54-34z" fill="url(#gold)"/>
+  <text x="42" y="106" fill="#f0d58a" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2">LA VOZ QUE LLAMA</text>
+  <text x="42" y="164" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="700">Quizás no es</text>
+  <text x="42" y="207" fill="#fff" font-family="Arial,sans-serif" font-size="32" font-weight="700">que Dios calló</text>
+  <path d="M42 232h78" stroke="#c9a34a" stroke-width="4" stroke-linecap="round"/>
+  <text x="42" y="274" fill="#d8c58f" font-family="Arial,sans-serif" font-size="17">Dios habla a las naciones</text>
+</svg>
