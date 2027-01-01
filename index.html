@@ -9,6 +9,12 @@
 *{box-sizing:border-box}
 body{margin:0;background:#07152d;color:#fff;font-family:Arial,sans-serif;line-height:1.7}
 header{padding:25px 18px;text-align:center;background:#0b2044;border-bottom:2px solid #c9a34a}
+.logo {
+  display: block;
+  width: min(150px, 42vw);
+  height: auto;
+  margin: 0 auto 12px;
+}
 header h1{color:#e6c46e;font-size:30px;margin:0}
 header p{margin:5px;color:#fff}
 nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;padding:15px;background:#102747}
@@ -26,6 +32,8 @@ footer{text-align:center;background:#0b2044;padding:25px;color:#d8c58f;border-to
 <body>
 
 <header>
+<img class="logo" src="assets/Sello_La_Voz_Que_Llama_Limpio.png"
+     alt="Logotipo del Ministerio Evangélico Pentecostal Digital La VOZ que Llama">
 <h1>LA VOZ QUE LLAMA</h1>
 <p>Ministerio Evangélico Pentecostal Digital</p>
 <p><strong>Dios habla a las naciones</strong></p>
@@ -52,7 +60,8 @@ footer{text-align:center;background:#0b2044;padding:25px;color:#d8c58f;border-to
 <h3>Video destacado</h3>
 <h3>Quizás no es que Dios calló</h3>
 <p>Una reflexión para quienes esperan una respuesta y necesitan recordar que Dios sigue hablando.</p>
-<p>Muy pronto podrás disfrutar aquí nuestros videos y reflexiones.</p>
+<a class="button" href="https://www.facebook.com/share/r/1AQCeVbFk9/"
+   target="_blank" rel="noopener noreferrer">Ver video destacado en Facebook</a>
 </div>
 </section>
 
